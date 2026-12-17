@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FolioBlox — Creative Director Portfolio</title>
+<meta name="description" content="FolioBlox is a concept portfolio for a creative director: brand strategy, identity, packaging and creative direction. A concept project by Zyberlane.">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FolioBlox — Creative Director Portfolio">
+<meta property="og:description" content="Concept portfolio for a creative director. A concept project by Zyberlane.">
+<meta property="og:image" content="https://folioblox-website-zyberlane.vercel.app/assets/img/og.jpg">
+<meta property="og:url" content="https://folioblox-website-zyberlane.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/mluvka-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/mluvka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/mluvka-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-1200.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1200.webp 1200w, assets/img/hero-1600.webp 1600w, assets/img/hero-2400.webp 2400w" imagesizes="100vw">
+<style>
+#loader{position:fixed;inset:0;z-index:9999;background:#0d0d0d;display:grid;place-items:center;transition:opacity .26s ease,visibility .26s ease}
+#loader.is-done{opacity:0;visibility:hidden}
+#loader[hidden]{display:none}
+html:not(.motion) #loader{display:none}
+body.is-loading{overflow:hidden}
+.loader__inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+.loader__mark{font-family:Mluvka,ui-sans-serif,system-ui,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.02em;color:#fff}
+.loader__bar{width:120px;height:2px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
+.loader__bar i{display:block;height:100%;width:45%;background:#ff5e00;border-radius:2px;animation:ldr 1.1s ease-in-out infinite}
+@keyframes ldr{0%{transform:translateX(-110%)}100%{transform:translateX(240%)}}
+</style>
+<script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('motion');document.documentElement.classList.add('is-loading-root');}</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading">
+<div id="loader" role="status" aria-live="polite" aria-label="Loading FolioBlox">
+  <div class="loader__inner">
+    <span class="loader__mark">FolioBlox<sup>®</sup></span>
+    <span class="loader__bar"><i></i></span>
+  </div>
+</div>
+<noscript><style>#loader{display:none}body.is-loading{overflow:auto}.hero__media img,.marquee__track{opacity:1 !important}</style></noscript>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="FolioBlox home">FolioBlox<sup>®</sup></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+  </nav>
+  <a class="btn btn--light nav__cta" href="#" data-credits>Get in touch <span class="btn__dot"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span></a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#" data-credits>Get in touch</a>
+  </nav>
+</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <picture>
+        <source type="image/webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1200.webp 1200w, assets/img/hero-1600.webp 1600w, assets/img/hero-2400.webp 2400w" sizes="100vw">
+        <img src="assets/img/hero-1200.webp" alt="Portrait of a creative director lit in orange, head tilted back, wearing round tinted glasses." width="2400" height="1600" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <div class="hero__fade" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__row">
+        <div class="hero__left">
+          <p class="hero__hey">Hey, I’m a</p>
+          <h1 class="hero__title">Creative Director</h1>
+        </div>
+        <div class="hero__right">
+          <p class="hero__lead">Great design should feel invisible.</p>
+          <p class="hero__sub">From logo to language, I build brands that connect and convert.</p>
+        </div>
+      </div>
+      <ul class="counters">
+        <li><span class="counters__num"><i>#</i>01</span><span class="counters__label">Brand Strategy</span></li>
+        <li><span class="counters__num"><i>#</i>02</span><span class="counters__label">Brand Identity Design</span></li>
+        <li><span class="counters__num"><i>#</i>03</span><span class="counters__label">Packaging Design</span></li>
+        <li><span class="counters__num"><i>#</i>04</span><span class="counters__label">Creative Direction</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="logos" aria-label="Trusted by brands I’ve helped shape">
+    <div class="logos__inner">
+      <p class="logos__label">Trusted by Brands I’ve Helped Shape</p>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marquee">
+          <img src="assets/img/logo-supa.png" alt="Supa Blox" width="480" height="97">
+          <img src="assets/img/logo-hype.png" alt="Hype Blox" width="480" height="96">
+          <img src="assets/img/logo-frame.png" alt="Frame Blox" width="480" height="89">
+          <img src="assets/img/logo-ultra.png" alt="Ultra Blox" width="480" height="89">
+          <img src="assets/img/logo-ship.png" alt="Ship Blox" width="480" height="102">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="behind" id="about">
+    <div class="behind__grid">
+      <div class="behind__left">
+        <p class="behind__eyebrow">Behind the Designs</p>
+        <h2 class="behind__title">Shaping Experiences That Make Life Simpler</h2>
+      </div>
+      <div class="behind__right">
+        <p class="behind__lead">I’m a product designer focused on building clean, intuitive interfaces that solve real-world problems.</p>
+        <div class="behind__cta">
+          <p class="behind__note">Let’s Build Something Meaningful Together</p>
+          <a class="btn btn--orange" href="#" data-credits>Get in touch <span class="btn__dot"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+    <div class="works" id="projects">
+      <figure class="work"><img src="assets/img/work-1-900.webp" alt="A black quilted jacket hanging from a steel wire against a pale sky." width="900" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="work"><img src="assets/img/work-2-960.webp" alt="A person in profile wearing large over-ear headphones, lit in black and white." width="960" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="work"><img src="assets/img/work-3-900.webp" alt="A black pump bottle with a blank label standing on a rock in black and white." width="900" height="1200" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__brand">FolioBlox<sup>®</sup></p>
+    <div class="foot__row">
+      <a class="foot__zyberlane" href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane <span aria-hidden="true">↗</span></a>
+      <button class="foot__i" type="button" data-credits aria-label="Credits and project information">i</button>
+    </div>
+    <p class="foot__fine">A concept project by Zyberlane. Front-end showcase only.</p>
+  </div>
+</footer>
+
+<div class="modal" id="credits" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="credits-title">
+    <button class="modal__close" type="button" data-close aria-label="Close">×</button>
+    <p class="modal__kicker">Credits</p>
+    <h2 class="modal__title" id="credits-title">FolioBlox is a concept project by Zyberlane.</h2>
+    <p class="modal__body">This is a front-end concept showcase, not a live studio. The layout and motion are inspired by the Folioblox template by Solt Wagner (Frameblox).</p>
+    <p class="modal__body">There is no contact form, no inbox and no backend here, so every “Get in touch” control opens this card instead of reaching anyone.</p>
+    <div class="modal__links">
+      <a href="https://zyberlane.com" target="_blank" rel="noopener">zyberlane.com <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
